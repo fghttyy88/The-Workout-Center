@@ -1,0 +1,477 @@
+<html lang="en" class="scroll-smooth"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Workout Center | Columbiana, OH</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body { font-family: 'Inter', sans-serif; }
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #0a0a0a; }
+::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #4d4d4d; }
+/* Background Noise */
+.bg-noise {
+background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+}
+/* Animation Classes */
+.reveal {
+opacity: 0;
+transform: translateY(30px);
+transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+will-change: opacity, transform;
+}
+.reveal.active {
+opacity: 1;
+transform: translateY(0);
+}
+/* Stagger Delays */
+.delay-100 { transition-delay: 100ms; }
+.delay-200 { transition-delay: 200ms; }
+.delay-300 { transition-delay: 300ms; }
+.delay-400 { transition-delay: 400ms; }
+/* Smooth Card Hover */
+.card-hover {
+transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.card-hover:hover {
+transform: translateY(-4px);
+box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.5);
+}
+</style></head>
+<body class="bg-neutral-950 text-neutral-200 antialiased selection:bg-lime-400 selection:text-black overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 top-0 bg-neutral-950/80 backdrop-blur-md border-b border-white/5 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2 reveal active">
+                <iconify-icon icon="lucide:dumbbell" class="text-lime-400 text-xl" stroke-width="1.5"></iconify-icon>
+                <span class="text-white font-semibold tracking-tight text-lg uppercase">The Workout<span class="text-neutral-500">Center</span></span>
+            </div>
+            <a href="#contact" class="hidden md:flex items-center gap-2 text-xs font-medium uppercase tracking-widest text-neutral-400 hover:text-white transition-colors reveal active delay-100">
+                Columbiana, OH
+                <div class="h-1.5 w-1.5 rounded-full bg-lime-500 animate-pulse"></div>
+            </a>
+            <a href="#contact" class="bg-white text-black text-sm font-medium py-2 px-4 rounded hover:bg-neutral-200 transition-all reveal active delay-200">
+                Join Now
+            </a>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <!-- Used a gym interior shot -->
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&amp;w=2070&amp;auto=format&amp;fit=crop" alt="The Workout Center Gym Floor" class="w-full h-full object-cover opacity-30 scale-105 animate-[pulse_10s_ease-in-out_infinite]">
+            <div class="absolute inset-0 bg-gradient-to-t from-neutral-950 via-neutral-950/80 to-transparent"></div>
+            <div class="absolute inset-0 bg-noise opacity-30 mix-blend-overlay"></div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto px-6 text-center">
+            <div class="reveal">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-lime-500/30 bg-lime-500/10 text-lime-400 text-xs font-medium tracking-wide mb-8 uppercase">
+                    <iconify-icon icon="lucide:map-pin" width="14" stroke-width="1.5"></iconify-icon>
+                    44228 State Route 14, Columbiana
+                </div>
+            </div>
+            
+            <h1 class="reveal delay-100 text-5xl md:text-7xl lg:text-8xl font-semibold text-white tracking-tighter leading-tight mb-6">
+                Your Goals.<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-neutral-200 to-neutral-600">Your Community.</span>
+            </h1>
+            
+            <p class="reveal delay-200 text-lg md:text-xl text-neutral-400 max-w-2xl mx-auto mb-10 leading-relaxed font-light">
+                Columbiana's premier fitness destination. Full service gym, group classes, and a supportive environment for every fitness level.
+            </p>
+            
+            <div class="reveal delay-300 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#contact" class="group w-full sm:w-auto bg-lime-400 hover:bg-lime-500 text-black text-sm font-semibold py-4 px-8 rounded transition-all transform hover:-translate-y-1 text-center shadow-[0_0_20px_rgba(163,230,53,0.3)] hover:shadow-[0_0_30px_rgba(163,230,53,0.5)]">
+                    Get a Day Pass
+                </a>
+                <a href="#services" class="group w-full sm:w-auto bg-transparent border border-white/20 hover:border-white text-white text-sm font-medium py-4 px-8 rounded transition-all hover:bg-white/5 text-center flex items-center justify-center gap-2">
+                    View Amenities
+                    <iconify-icon icon="lucide:arrow-down" width="16" stroke-width="1.5" class="group-hover:translate-y-0.5 transition-transform"></iconify-icon>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Who This Is For / Features -->
+    <section class="py-24 bg-neutral-950 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-neutral-800 border border-neutral-800 overflow-hidden rounded-lg reveal">
+                
+                <!-- Features -->
+                <div class="bg-neutral-900/50 p-10 md:p-16 relative group transition-colors duration-500 hover:bg-neutral-900">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-lime-500 origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-500 ease-out"></div>
+                    <h3 class="text-2xl font-semibold text-white tracking-tight mb-8 flex items-center gap-3">
+                        <span class="text-lime-400">WHY CHOOSE US</span>
+                    </h3>
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-4">
+                            <div class="mt-1 text-lime-400">
+                                <iconify-icon icon="lucide:dumbbell" width="24" stroke-width="1.5"></iconify-icon>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-medium">Quality Equipment</h4>
+                                <p class="text-sm text-neutral-400 mt-1">A wide selection of free weights, machines, and cardio equipment for all training styles.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="mt-1 text-lime-400">
+                                <iconify-icon icon="lucide:users" width="24" stroke-width="1.5"></iconify-icon>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-medium">Group Classes</h4>
+                                <p class="text-sm text-neutral-400 mt-1">Engaging group fitness classes led by instructors to keep you motivated and moving.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="mt-1 text-lime-400">
+                                <iconify-icon icon="lucide:user-check" width="24" stroke-width="1.5"></iconify-icon>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-medium">Personal Training</h4>
+                                <p class="text-sm text-neutral-400 mt-1">Work one-on-one with certified trainers to build a program specific to your goals.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Atmosphere -->
+                <div class="bg-neutral-950 p-10 md:p-16 relative transition-colors duration-500 hover:bg-neutral-900/80">
+                    <h3 class="text-2xl font-semibold text-white tracking-tight mb-8 flex items-center gap-3">
+                        <span class="text-neutral-500">THE ATMOSPHERE</span>
+                    </h3>
+                    <ul class="space-y-6 opacity-80">
+                        <li class="flex items-start gap-4">
+                            <div class="mt-1 text-neutral-500">
+                                <iconify-icon icon="lucide:heart-handshake" width="24" stroke-width="1.5"></iconify-icon>
+                            </div>
+                            <div>
+                                <h4 class="text-neutral-200 font-medium">Local &amp; Friendly</h4>
+                                <p class="text-sm text-neutral-500 mt-1">We aren't a big corporate chain. We are a hometown gym where people know your name.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="mt-1 text-neutral-500">
+                                <iconify-icon icon="lucide:shield-check" width="24" stroke-width="1.5"></iconify-icon>
+                            </div>
+                            <div>
+                                <h4 class="text-neutral-200 font-medium">Clean &amp; Safe</h4>
+                                <p class="text-sm text-neutral-500 mt-1">We take pride in maintaining a spotless facility with well-maintained equipment.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="mt-1 text-neutral-500">
+                                <iconify-icon icon="lucide:layout-grid" width="24" stroke-width="1.5"></iconify-icon>
+                            </div>
+                            <div>
+                                <h4 class="text-neutral-200 font-medium">Spacious Layout</h4>
+                                <p class="text-sm text-neutral-500 mt-1">Plenty of room to move, stretch, and lift without feeling crowded.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Services / Programs Section -->
+    <section id="services" class="py-24 bg-neutral-950 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-16 reveal">
+                <h2 class="text-3xl md:text-5xl font-semibold text-white tracking-tight mb-6">Membership Options</h2>
+                <p class="text-neutral-400 max-w-xl text-lg">Flexible plans designed for your lifestyle. No hidden gimmicks.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                
+                <!-- Card 1 -->
+                <div class="card-hover reveal bg-neutral-900 border border-white/5 rounded-xl p-8 hover:border-lime-500/30 flex flex-col group">
+                    <div class="mb-6 p-3 bg-neutral-800 w-fit rounded-lg text-white group-hover:text-lime-400 transition-colors">
+                        <iconify-icon icon="lucide:calendar-days" width="24" stroke-width="1.5"></iconify-icon>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-2 tracking-tight">Day Passes</h3>
+                    <p class="text-neutral-400 text-sm mb-8 h-10">Visiting Columbiana or just want to try us out? Perfect for short-term access.</p>
+                    <ul class="space-y-4 mb-8 flex-1">
+                        <li class="flex items-center gap-3 text-sm text-neutral-300">
+                            <iconify-icon icon="lucide:check" class="text-lime-500" stroke-width="1.5"></iconify-icon> Full Facility Access
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-neutral-300">
+                            <iconify-icon icon="lucide:check" class="text-lime-500" stroke-width="1.5"></iconify-icon> No Commitment
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-neutral-300">
+                            <iconify-icon icon="lucide:check" class="text-lime-500" stroke-width="1.5"></iconify-icon> Great for Visitors
+                        </li>
+                    </ul>
+                    <a href="#contact" class="w-full block text-center border border-white/10 hover:bg-white hover:text-black text-white py-3 rounded text-sm font-medium transition-colors">Inquire at Desk</a>
+                </div>
+
+                <!-- Card 2 (Popular) -->
+                <div class="card-hover reveal delay-100 bg-neutral-900 border border-lime-500/50 rounded-xl p-8 relative shadow-[0_0_30px_rgba(132,204,22,0.1)] flex flex-col transform md:-translate-y-4 group">
+                    <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-lime-500 text-black text-[10px] font-bold uppercase tracking-widest py-1 px-3 rounded-full">
+                        Standard
+                    </div>
+                    <div class="mb-6 p-3 bg-lime-500 w-fit rounded-lg text-black">
+                        <iconify-icon icon="lucide:key" width="24" stroke-width="1.5"></iconify-icon>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-2 tracking-tight">Monthly Membership</h3>
+                    <p class="text-neutral-400 text-sm mb-8 h-10">Regular access to everything we offer. The standard for locals.</p>
+                    <ul class="space-y-4 mb-8 flex-1">
+                        <li class="flex items-center gap-3 text-sm text-white">
+                            <iconify-icon icon="lucide:check" class="text-lime-400" stroke-width="1.5"></iconify-icon> Gym Floor Access
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-white">
+                            <iconify-icon icon="lucide:check" class="text-lime-400" stroke-width="1.5"></iconify-icon> Group Classes Included
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-white">
+                            <iconify-icon icon="lucide:check" class="text-lime-400" stroke-width="1.5"></iconify-icon> Locker Room Access
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-white">
+                            <iconify-icon icon="lucide:check" class="text-lime-400" stroke-width="1.5"></iconify-icon> Free Induction
+                        </li>
+                    </ul>
+                    <a href="#contact" class="w-full block text-center bg-lime-400 hover:bg-lime-500 text-black py-3 rounded text-sm font-semibold transition-colors shadow-lg shadow-lime-500/20">Sign Up Today</a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card-hover reveal delay-200 bg-neutral-900 border border-white/5 rounded-xl p-8 hover:border-lime-500/30 flex flex-col group">
+                    <div class="mb-6 p-3 bg-neutral-800 w-fit rounded-lg text-white group-hover:text-lime-400 transition-colors">
+                        <iconify-icon icon="lucide:users-2" width="24" stroke-width="1.5"></iconify-icon>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-2 tracking-tight">Family &amp; Student</h3>
+                    <p class="text-neutral-400 text-sm mb-8 h-10">Discounted rates for couples, families, and students.</p>
+                    <ul class="space-y-4 mb-8 flex-1">
+                        <li class="flex items-center gap-3 text-sm text-neutral-300">
+                            <iconify-icon icon="lucide:check" class="text-lime-500" stroke-width="1.5"></iconify-icon> Family Add-ons
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-neutral-300">
+                            <iconify-icon icon="lucide:check" class="text-lime-500" stroke-width="1.5"></iconify-icon> Student Rates
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-neutral-300">
+                            <iconify-icon icon="lucide:check" class="text-lime-500" stroke-width="1.5"></iconify-icon> Senior Rates
+                        </li>
+                    </ul>
+                    <a href="#contact" class="w-full block text-center border border-white/10 hover:bg-white hover:text-black text-white py-3 rounded text-sm font-medium transition-colors">Contact Us</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Social Proof -->
+    <section id="stats-section" class="py-24 bg-neutral-900 border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Testimonial 1 -->
+                <div class="reveal delay-100 bg-neutral-950 p-8 rounded-lg relative card-hover border border-transparent hover:border-white/5">
+                    <div class="text-lime-500 mb-6">
+                        <iconify-icon icon="lucide:quote" width="24" stroke-width="1.5"></iconify-icon>
+                    </div>
+                    <p class="text-neutral-300 leading-relaxed mb-6 text-sm">"Great place to workout. Clean equipment, friendly staff, and never too crowded. It's exactly what I needed in a local gym."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-neutral-800 rounded-full flex items-center justify-center text-xs font-bold text-white">JD</div>
+                        <div>
+                            <p class="text-white text-sm font-semibold">James D.</p>
+                            <p class="text-neutral-500 text-xs">Member since 2021</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="reveal delay-200 bg-neutral-950 p-8 rounded-lg relative card-hover border border-transparent hover:border-white/5">
+                    <div class="text-lime-500 mb-6">
+                        <iconify-icon icon="lucide:quote" width="24" stroke-width="1.5"></iconify-icon>
+                    </div>
+                    <p class="text-neutral-300 leading-relaxed mb-6 text-sm">"I love the classes! The instructors are patient and it's a great community of people. Highly recommend."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-neutral-800 rounded-full flex items-center justify-center text-xs font-bold text-white">MS</div>
+                        <div>
+                            <p class="text-white text-sm font-semibold">Mary S.</p>
+                            <p class="text-neutral-500 text-xs">Class Participant</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="reveal delay-300 bg-neutral-950 p-8 rounded-lg relative card-hover border border-transparent hover:border-white/5">
+                    <div class="text-lime-500 mb-6">
+                        <iconify-icon icon="lucide:quote" width="24" stroke-width="1.5"></iconify-icon>
+                    </div>
+                    <p class="text-neutral-300 leading-relaxed mb-6 text-sm">"It has everything I need for my lifting routine. The staff is always helpful if you have questions about machines."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-neutral-800 rounded-full flex items-center justify-center text-xs font-bold text-white">BM</div>
+                        <div>
+                            <p class="text-white text-sm font-semibold">Brian M.</p>
+                            <p class="text-neutral-500 text-xs">Local Resident</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Staff / Location Info -->
+    <section class="py-24 bg-neutral-950">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="w-full md:w-1/2 relative reveal">
+                    <div class="aspect-[3/4] rounded-lg overflow-hidden bg-neutral-900 relative group">
+                        <!-- Generic trainer/gym image -->
+                        <img src="https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?q=80&amp;w=2069&amp;auto=format&amp;fit=crop" alt="The Workout Center Staff" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 ease-out scale-100 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 translate-y-2 opacity-90 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+                            <p class="text-white text-xl font-semibold tracking-tight">Dedicated Staff</p>
+                            <p class="text-lime-400 text-sm font-medium">Here to help you succeed</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 reveal delay-100">
+                    <h2 class="text-3xl font-semibold text-white tracking-tight mb-6">More Than Just A Gym.</h2>
+                    <p class="text-neutral-400 leading-relaxed mb-8">
+                        The Workout Center in Columbiana has been serving the community with a commitment to health and wellness. Whether you are training for a competition or just trying to stay active, we provide the tools and support you need.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3 group">
+                            <div class="w-8 h-8 rounded bg-neutral-900 border border-white/5 flex items-center justify-center text-lime-400 group-hover:bg-lime-500 group-hover:text-black transition-colors duration-300">
+                                <iconify-icon icon="lucide:map" width="16" stroke-width="1.5"></iconify-icon>
+                            </div>
+                            <span class="text-neutral-200 text-sm">Convenient Location on State Route 14</span>
+                        </li>
+                        <li class="flex items-center gap-3 group">
+                            <div class="w-8 h-8 rounded bg-neutral-900 border border-white/5 flex items-center justify-center text-lime-400 group-hover:bg-lime-500 group-hover:text-black transition-colors duration-300">
+                                <iconify-icon icon="lucide:calendar-check" width="16" stroke-width="1.5"></iconify-icon>
+                            </div>
+                            <span class="text-neutral-200 text-sm">Flexible Membership Options</span>
+                        </li>
+                        <li class="flex items-center gap-3 group">
+                            <div class="w-8 h-8 rounded bg-neutral-900 border border-white/5 flex items-center justify-center text-lime-400 group-hover:bg-lime-500 group-hover:text-black transition-colors duration-300">
+                                <iconify-icon icon="lucide:users" width="16" stroke-width="1.5"></iconify-icon>
+                            </div>
+                            <span class="text-neutral-200 text-sm">Friendly Community Environment</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Strong CTA -->
+    <section class="py-24 bg-lime-500 text-neutral-950 relative overflow-hidden reveal">
+        <div class="absolute top-0 right-0 p-32 bg-lime-400 rounded-full blur-3xl opacity-30 translate-x-1/2 -translate-y-1/2"></div>
+        
+        <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+            <h2 class="text-4xl md:text-6xl font-bold tracking-tighter mb-6 leading-tight">
+                Start Your Fitness Journey<br>In Columbiana Today.
+            </h2>
+            <p class="text-neutral-800 text-lg font-medium mb-10 max-w-2xl mx-auto">
+                Stop waiting. Join a community that supports your goals. Walk-ins welcome to check out the facility.
+            </p>
+            <a href="#contact" class="inline-flex items-center gap-2 bg-black text-white px-8 py-4 rounded text-sm font-semibold hover:bg-neutral-800 transition-all hover:scale-105 shadow-xl">
+                Contact Us Now
+                <iconify-icon icon="lucide:arrow-right" width="16" stroke-width="1.5"></iconify-icon>
+            </a>
+        </div>
+    </section>
+
+    <!-- 7. Contact / Map Info -->
+    <section id="contact" class="py-24 bg-neutral-950">
+        <div class="max-w-4xl mx-auto px-6 reveal">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-semibold text-white tracking-tight mb-4">Visit The Workout Center</h2>
+                <p class="text-neutral-400 text-sm">We are located conveniently on State Route 14.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                <!-- Contact Info -->
+                <div class="bg-neutral-900 border border-white/5 p-8 rounded-xl">
+                    <h3 class="text-xl font-semibold text-white mb-6">Contact Info</h3>
+                    <div class="space-y-4">
+                         <div class="flex items-start gap-4">
+                            <iconify-icon icon="lucide:map-pin" class="text-lime-500 mt-1" width="20"></iconify-icon>
+                            <div>
+                                <p class="text-neutral-300 font-medium">Address</p>
+                                <p class="text-neutral-500 text-sm">44228 State Route 14<br>Columbiana, OH 44408</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <iconify-icon icon="lucide:phone" class="text-lime-500 mt-1" width="20"></iconify-icon>
+                            <div>
+                                <p class="text-neutral-300 font-medium">Phone</p>
+                                <a href="tel:3304821400" class="text-neutral-500 text-sm hover:text-white transition-colors">(330) 482-1400</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <iconify-icon icon="lucide:clock" class="text-lime-500 mt-1" width="20"></iconify-icon>
+                            <div>
+                                <p class="text-neutral-300 font-medium">Opening Hours</p>
+                                <p class="text-neutral-500 text-sm">Mon-Fri: 8:00 AM - 8:00 PM<br>Sat: 8:00 AM - 2:00 PM<br>Sun: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <form class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-medium text-neutral-500 uppercase tracking-wider mb-2">Name</label>
+                        <input type="text" class="w-full bg-neutral-900 border border-neutral-800 text-white px-4 py-3 rounded focus:outline-none focus:border-lime-500 focus:ring-1 focus:ring-lime-500 transition-colors placeholder-neutral-600 focus:bg-neutral-900/80" placeholder="Your Name">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-medium text-neutral-500 uppercase tracking-wider mb-2">Email</label>
+                        <input type="email" class="w-full bg-neutral-900 border border-neutral-800 text-white px-4 py-3 rounded focus:outline-none focus:border-lime-500 focus:ring-1 focus:ring-lime-500 transition-colors placeholder-neutral-600 focus:bg-neutral-900/80" placeholder="your@email.com">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-medium text-neutral-500 uppercase tracking-wider mb-2">Message</label>
+                        <textarea class="w-full bg-neutral-900 border border-neutral-800 text-white px-4 py-3 rounded focus:outline-none focus:border-lime-500 focus:ring-1 focus:ring-lime-500 transition-colors placeholder-neutral-600 focus:bg-neutral-900/80 h-24" placeholder="I'm interested in joining..."></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full bg-lime-400 hover:bg-lime-500 text-black font-semibold py-3 rounded transition-all transform hover:-translate-y-1 flex items-center justify-center gap-2 group shadow-lg hover:shadow-lime-500/20">
+                        Send Message
+                        <iconify-icon icon="lucide:send" width="16" stroke-width="1.5" class="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></iconify-icon>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-black border-t border-white/5 text-center reveal">
+        <div class="flex items-center justify-center gap-2 mb-6 opacity-50 hover:opacity-100 transition-opacity">
+            <iconify-icon icon="lucide:dumbbell" class="text-white text-lg" stroke-width="1.5"></iconify-icon>
+            <span class="text-white font-semibold tracking-tight uppercase text-sm">The Workout<span class="text-neutral-500">Center</span></span>
+        </div>
+        <p class="text-neutral-600 text-xs mb-2">
+            44228 State Route 14, Columbiana, OH 44408 | (330) 482-1400
+        </p>
+        <p class="text-neutral-700 text-[10px]">
+            © 2024 The Workout Center. All Rights Reserved.
+        </p>
+    </footer>
+
+    <!-- Animation Scripts -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. General Reveal Animation
+            const revealElements = document.querySelectorAll('.reveal');
+            
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: "0px 0px -50px 0px"
+            });
+
+            revealElements.forEach(element => revealObserver.observe(element));
+        });
+    </script>
+
+</body></html>
